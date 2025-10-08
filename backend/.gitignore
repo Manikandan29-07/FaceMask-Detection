@@ -1,0 +1,10 @@
+venv/
+
+__pycache__/
+*.pyc
+
+
+src/ml_pipeline/data/
+
+*.h5
+*.xml

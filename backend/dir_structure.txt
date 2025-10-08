@@ -1,0 +1,19 @@
+face-mask-detector/
+├── .venv/                         # The isolated Python environment
+├── data/                          # Dataset (masked/unmasked faces)
+├── notebooks/                     # (Optional) For initial data exploration/testing
+├── trained_model/
+│   └── mask_detector.h5           # The trained model file (saved by train.py)
+│   └── haarcascade_frontalface_default.xml # Haar Cascade file
+├── requirements.txt               # List of all Python dependencies
+├── src/
+│   ├── ml_pipeline/
+│   │   ├── data_preprocessor.py   # Code to load, resize, and augment data
+│   │   ├── model_builder.py       # Code to define the CNN architecture
+│   │   └── train.py               # Script to run the training and save the model
+│   └── deployment/
+│       ├── __init__.py
+│       ├── predictor.py           # Contains the core logic: load model, process frame, predict, alert
+│       └── main.py (FastAPI)      # The main FastAPI application/server code
+│                                  # (This is where you load the model ONCE on startup and call predictor.py logic)
+└── run_webcam.py (Optional)       # Simple script to test real-time detection without FastAPI
