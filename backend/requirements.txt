@@ -1,3 +1,7 @@
 tensorflow
 scipy
 scikit-learn
+cv2
+fastapi
+uvicorn 
+python-multipart

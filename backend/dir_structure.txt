@@ -17,3 +17,11 @@ face-mask-detector/
 │       └── main.py (FastAPI)      # The main FastAPI application/server code
 │                                  # (This is where you load the model ONCE on startup and call predictor.py logic)
 └── run_webcam.py (Optional)       # Simple script to test real-time detection without FastAPI
+
+
+
+val_accuracy: 0.9754 - val_loss: 0.0638
+
+29/29 ━━━━━━━━━━━━━━━━━━━━ 89s 3s/step - accuracy: 0.9759 - loss: 0.0628 
+Final Validation Loss : 0.0628
+Final Validation Accuracy : 0.9759
