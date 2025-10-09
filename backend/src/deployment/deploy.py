@@ -62,7 +62,7 @@ def classify_image_array(image_array):
     
     # 2. Predict
     predictions = model.predict(image_final, verbose=0)[0]
-    
+    print("Predictions : ",predictions)
     # 3. Determine result
     predicted_index = np.argmax(predictions)
     
