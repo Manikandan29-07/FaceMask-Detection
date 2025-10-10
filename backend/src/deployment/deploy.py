@@ -61,10 +61,10 @@ def classify_image_array(image_array):
     image_final = np.expand_dims(image_normalized, axis=0) # (1, 224, 224, 3)
     
     # 2. Predict
-    predictions = model.predict(image_final, verbose=0)[0]
-    print("Predictions : ",predictions)
+    predictions = model.predict(image_final, verbose=0)[0]      #Predictions :  [0.41449663 0.0121145  0.5733889 ] - looks like this
+    # print("Predictions : ",predictions)           
     # 3. Determine result
-    predicted_index = np.argmax(predictions)
+    predicted_index = np.argmax(predictions)                # Take the index of the high probability value , here it takes 2
     
     # FIXED: Dictionary lookup using []
     label_text = CLASS_LABELS[predicted_index] 
